@@ -1,5 +1,9 @@
 # Universal A/C IR Control For Home Assistant (ESPHome Project)
 
+**I've made a dedicated hardware as an upgrade of this project, it also has an onboard temperature and humidity sensor.**  [https://github.com/timj-code/universal_ac_controller](https://github.com/timj-code/universal_ac_controller)
+
+
+
 This ESPHome project turns an ESP32 module combined with a BC7215 module into a universal A/C IR remote control that integrates seamlessly with Home Assistant. It supports one-step pairing with almost any air conditioner.
 
 You can control your air conditioner through Home Assistant if:
